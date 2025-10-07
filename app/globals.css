@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+
+.Toastify__progress-bar {
+  background: #820ade !important; /* green */
+}
+
+.Toastify__progress-bar--bg{
+    background: #ae00ff !important; /* green */
+}
